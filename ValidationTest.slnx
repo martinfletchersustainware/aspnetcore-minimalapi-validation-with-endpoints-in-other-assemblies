@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ValidationTest.Endpoints/ValidationTest.Endpoints.csproj" Id="72b20280-7d1d-4b14-8e8a-e09cabaa3575" />
+  <Project Path="ValidationTest/ValidationTest.csproj" />
+</Solution>

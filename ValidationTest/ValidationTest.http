@@ -1,0 +1,219 @@
+@ValidationTest_HostAddress = https://localhost:7000
+
+GET {{ValidationTest_HostAddress}}/same-assembly?title=test
+Accept: application/json
+
+###
+
+GET {{ValidationTest_HostAddress}}/same-assembly?title=testtitletoolong
+Accept: application/json
+
+###
+
+GET {{ValidationTest_HostAddress}}/same-assembly-with-services?title=test
+Accept: application/json
+
+###
+
+GET {{ValidationTest_HostAddress}}/same-assembly-with-services?title=testtitletoolong
+Accept: application/json
+
+###
+
+GET {{ValidationTest_HostAddress}}/same-assembly-other-assembly-note?title=test
+Accept: application/json
+
+###
+
+GET {{ValidationTest_HostAddress}}/same-assembly-other-assembly-note?title=testtitletoolong
+Accept: application/json
+
+###
+
+GET {{ValidationTest_HostAddress}}/same-assembly-other-assembly-note-with-services?title=test
+Accept: application/json
+
+###
+
+GET {{ValidationTest_HostAddress}}/same-assembly-other-assembly-note-with-services?title=testtitletoolong
+Accept: application/json
+
+###
+
+GET {{ValidationTest_HostAddress}}/other-assembly?title=test
+Accept: application/json
+
+###
+
+GET {{ValidationTest_HostAddress}}/other-assembly?title=testtitletoolong
+Accept: application/json
+
+###
+
+GET {{ValidationTest_HostAddress}}/other-assembly-with-services?title=test
+Accept: application/json
+
+###
+
+GET {{ValidationTest_HostAddress}}/other-assembly-with-services?title=testtitletoolong
+Accept: application/json
+
+###
+
+POST {{ValidationTest_HostAddress}}/same-assembly
+Content-Type: application/json
+
+{
+  "title": "test"
+}
+
+###
+
+POST {{ValidationTest_HostAddress}}/same-assembly
+Content-Type: application/json
+
+{
+  "title": "testtitletoolong"
+}
+
+###
+
+POST {{ValidationTest_HostAddress}}/same-assembly-with-services
+Content-Type: application/json
+
+{
+  "title": "test"
+}
+
+###
+
+POST {{ValidationTest_HostAddress}}/same-assembly-with-services
+Content-Type: application/json
+
+{
+  "title": "testtitletoolong"
+}
+
+###
+
+POST {{ValidationTest_HostAddress}}/same-assembly-other-assembly-note
+Content-Type: application/json
+
+{
+  "title": "test"
+}
+
+###
+
+POST {{ValidationTest_HostAddress}}/same-assembly-other-assembly-note
+Content-Type: application/json
+
+{
+  "title": "testtitletoolong"
+}
+
+###
+
+POST {{ValidationTest_HostAddress}}/same-assembly-other-assembly-note-with-services
+Content-Type: application/json
+
+{
+  "title": "test"
+}
+
+###
+
+POST {{ValidationTest_HostAddress}}/same-assembly-other-assembly-note-with-services
+Content-Type: application/json
+
+{
+  "title": "testtitletoolong"
+}
+
+###
+
+POST {{ValidationTest_HostAddress}}/other-assembly
+Content-Type: application/json
+
+{
+  "title": "test"
+}
+
+###
+
+POST {{ValidationTest_HostAddress}}/other-assembly
+Content-Type: application/json
+
+{
+  "title": "testtitletoolong"
+}
+
+###
+
+POST {{ValidationTest_HostAddress}}/other-assembly-with-services
+Content-Type: application/json
+
+{
+  "title": "test"
+}
+
+###
+
+POST {{ValidationTest_HostAddress}}/other-assembly-with-services
+Content-Type: application/json
+
+{
+  "title": "testtitletoolong"
+}
+
+###
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
